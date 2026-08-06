@@ -17,6 +17,8 @@ public class Main {
 
         System.out.println("Hola, %s! Bienvenido al proyecto con Git.".formatted(nombre));
 
+        System.out.println("Hasta luego, %s. Gracias por usar el programa.".formatted(nombre));
+
         sc.close();
     }
 }
